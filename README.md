@@ -1,6 +1,6 @@
 # Fleet MOT and tax reminders
 
-[![CI](https://github.com/vardic-dev/fleet-mot-reminders/actions/workflows/ci.yml/badge.svg)](https://github.com/vardic-dev/fleet-mot-reminders/actions/workflows/ci.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
 
 A weekly email or Slack message listing every vehicle in your fleet whose MOT or road tax runs out soon. Put your registrations in a CSV, add a key and a schedule, and you stop finding out at the roadside.
 
@@ -62,7 +62,8 @@ Expired dates are included and shown first. Registrations that cannot be looked 
 
 1. Fork or copy this repo (keep it private if the CSV is sensitive).
 2. Add repository secrets: `VARDIC_API_KEY`, plus `SLACK_WEBHOOK_URL` and/or `SMTP_HOST`, `SMTP_USER`, `SMTP_PASSWORD`, `EMAIL_FROM`, `EMAIL_TO`.
-3. `.github/workflows/reminders.yml` runs every Monday at 07:00 UTC. Use **Run workflow** to run it now, with a custom number of days or as a dry run.
+3. Copy `examples/github-actions/reminders.yml` to `.github/workflows/` in your fork (optionally `ci.yml` too, which runs the tests).
+4. The workflow runs every Monday at 07:00 UTC. Use **Run workflow** to run it now, with a custom number of days or as a dry run.
 
 ## Tests
 
